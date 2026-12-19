@@ -1,0 +1,17 @@
+name: photo_studio
+description: استوديو الصور - تعديل الصور بفلاتر وأدوات متعددة
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  image: ^4.2.0
+  google_fonts: ^6.2.1
+
+flutter:
+  uses-material-design: true
